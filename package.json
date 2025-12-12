@@ -24,7 +24,7 @@
   ],
   "dependencies": {
     "recurse": "git://github.com/zillow/recurse.git#zillow",
-    "inotify": "~1.2.1"
+    "inotify": "~1.4.6"
   },
   "devDependencies": {
     "tap": "~0.4.3",
